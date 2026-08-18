@@ -1,0 +1,12 @@
+[
+  {"id":"r-1001","player":"Steve","mode":"Crystal","tier":"LT4","tester":"Alex","discordUserId":"10001","createdAt":"2026-08-18T17:32:00.000Z"},
+  {"id":"r-1002","player":"DreamPvP","mode":"Sword","tier":"HT3","tester":"Noah","discordUserId":"10002","createdAt":"2026-08-18T17:20:00.000Z"},
+  {"id":"r-1003","player":"VoidWalker","mode":"Mace","tier":"LT3","tester":"Kai","discordUserId":"10003","createdAt":"2026-08-18T17:03:00.000Z"},
+  {"id":"r-1004","player":"Cobalt","mode":"Axe","tier":"HT4","tester":"Ryan","discordUserId":"10004","createdAt":"2026-08-18T16:34:00.000Z"},
+  {"id":"r-1005","player":"ClutchGod","mode":"UHC","tier":"HT4","tester":"Alex","discordUserId":"10005","createdAt":"2026-08-18T16:11:00.000Z"},
+  {"id":"r-1006","player":"Nightfall","mode":"SMP","tier":"LT4","tester":"Noah","discordUserId":"10006","createdAt":"2026-08-18T15:42:00.000Z"},
+  {"id":"r-1007","player":"Zenith","mode":"Crystal","tier":"LT2","tester":"Kai","discordUserId":"10007","createdAt":"2026-08-18T15:02:00.000Z"},
+  {"id":"r-1008","player":"FrostByte","mode":"Crystal","tier":"HT3","tester":"Ryan","discordUserId":"10008","createdAt":"2026-08-18T14:33:00.000Z"},
+  {"id":"r-1009","player":"Zenith","mode":"Sword","tier":"LT2","tester":"Alex","discordUserId":"10007","createdAt":"2026-08-18T13:51:00.000Z"},
+  {"id":"r-1010","player":"FrostByte","mode":"Sword","tier":"HT3","tester":"Noah","discordUserId":"10008","createdAt":"2026-08-18T13:17:00.000Z"}
+]
