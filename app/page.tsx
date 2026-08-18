@@ -1,7 +1,7 @@
 "use client";
 
 import { FormEvent, useEffect, useMemo, useState } from "react";
-import { MODES, TIERS, type Mode, type Tier, type Result } from "@/lib/store";
+import { MODES, TIERS, type Mode, type Tier, type Result } from "@/lib/types";
 
 const modeLeaders: Record<Mode, string> = { Crystal: "VoidWalker", Sword: "DreamPvP", Axe: "Cobalt", UHC: "ClutchGod", Mace: "Steve", SMP: "Nightfall" };
 const tierRank = Object.fromEntries(TIERS.map((t, i) => [t, i])) as Record<Tier, number>;

@@ -44,3 +44,7 @@ Development/local deployments persist results to `data/results.json`. On read-on
 - Validate Discord identities server-side.
 - Add player profile routes and historical tier changes.
 - Add rate limiting, audit logs, and moderation/reversal tools.
+
+## Vercel deployment
+
+The browser UI uses `lib/types.ts` for shared types/constants. The filesystem-backed `lib/store.ts` is server-only and is imported only by API routes. For production persistence on Vercel, replace the JSON file store with a database.

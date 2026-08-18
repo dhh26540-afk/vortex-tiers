@@ -1,3 +1,5 @@
+export const runtime = "nodejs";
+
 import { NextRequest, NextResponse } from "next/server";
 import { addResult, getResults, MODES, TIERS, type Mode, type Tier } from "@/lib/store";
 
